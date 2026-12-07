@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b1317"><meta name="description" content="A portfolio case study for a forex and gold research terminal with market structure scanning, historical replay, and backtesting."><title>555 Forex Trading Terminal | dwoped</title><link rel="stylesheet" href="../case-study.css"><script src="replay.js" defer></script></head>
+<body class="terminal">
+<a href="#main" class="skip">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="../../index.html">dwoped.</a><a class="back" href="../../index.html#work">← Ideas in motion</a></div></header>
+<main id="main" class="wrap">
+<section class="hero"><p class="kicker">02 / Forex &amp; Gold · Research case study</p><h1>555 Forex<br>Trading Terminal.</h1><p class="lede">A workspace for testing a trading idea before trusting it. The terminal brings market-structure scanning, backtests, and historical replay together while leaving execution manual.</p><span class="pill">Research prototype · No orders placed</span></section>
+<section class="replay" aria-labelledby="replay-title">
+<div><svg class="chart" viewBox="0 0 580 250" role="img" aria-labelledby="chart-title" width="580" height="250">
+<title id="chart-title">Illustrative candlestick replay with simulated data</title>
+<rect width="580" height="250" rx="13" fill="#0b161c"/>
+<path d="M24 54h531M24 97h531M24 140h531M24 183h531M24 218h531M86 32v186M178 32v186M270 32v186M362 32v186M454 32v186" fill="none" stroke="#2f4650"/>
+<text x="24" y="23">ILLUSTRATIVE REPLAY · NO LIVE PRICES</text>
+<rect id="zone" x="166" y="115" width="389" height="27" rx="3" fill="#82e8bf27" stroke="#67ad97" stroke-dasharray="4 4" opacity="0"/>
+<g id="candles"></g>
+<text id="zone-label" x="330" y="136" opacity="0">Example imbalance zone</text>
+</svg></div>
+<div><p class="kicker">Interactive visual example</p><h2 id="replay-title">Read a setup in sequence.</h2><p>Step through a synthetic chart to see which decisions the terminal helps document.</p>
+<div class="actions" aria-label="Replay step"><button type="button" data-step="0" aria-pressed="true">1 · Context</button><button type="button" data-step="1" aria-pressed="false">2 · Zone</button><button type="button" data-step="2" aria-pressed="false">3 · Confirm</button></div>
+<h3 id="step-title"></h3><p id="step-text" class="demo-status" role="status"></p></div></section>
+<section class="section" aria-labelledby="terminal-method"><p class="kicker">What the terminal does</p><h2 id="terminal-method">Find it, replay it, test it.</h2><div class="grids">
+<article class="tile"><h3>Scan the market</h3><p>Surface fair value gaps and order blocks. Look for a confirmed break or change in market structure rather than treating a zone as an entry on its own.</p></article>
+<article class="tile"><h3>Replay the setup</h3><p>Step through historical price action in order. Compare an entry on confirmation with one that waits for a retest.</p></article>
+<article class="tile"><h3>Check the rules across samples</h3><p>Compare results by instrument and session. The next research step is testing on data not used to tune the rules, before drawing conclusions about live performance.</p></article>
+</div></section>
+</main><footer class="wrap footer"><span>© 2026 · Dwoped · Synthetic data above</span><a href="../../index.html#work">Back to Ideas in motion ↑</a></footer>
+</body></html>

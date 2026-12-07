@@ -13,3 +13,30 @@
 .scroll-round{display:grid;place-items:center;width:48px;height:48px;border:1px solid var(--blue);border-radius:50%;font-size:23px;color:var(--blue);transition:background .2s,transform .2s,color .2s}
 .scroll-explore:hover .scroll-round,.scroll-explore:focus-visible .scroll-round{background:var(--blue2);color:#fff;transform:translateY(4px)}
 @media(max-width:700px){#focus{padding-bottom:48px}#work{padding-top:48px}.scroll-round{width:42px;height:42px}}
+
+/* Ideas in motion: Lynn and the Forex Trading Terminal */
+.project-visual.visual-lynn,.project-visual.visual-terminal{position:relative;overflow:hidden;isolation:isolate}
+.visual-lynn{background:radial-gradient(ellipse at 50% 54%,#4c131f 0%,#220e19 43%,#100d17 82%);color:#fff1f4}
+.lynn-orb{position:absolute;left:50%;top:50%;width:min(29%,94px);aspect-ratio:1;transform:translate(-50%,-50%);display:block;border:1px solid #ffafa6;border-radius:50%;background:radial-gradient(circle at 39% 37%,#fff1e5 0%,#ff9b8d 12%,#ff594f 31%,#941725 64%,#340b1c 88%);box-shadow:0 0 23px #ff453c88,0 0 55px #e13e4d62,inset 0 0 14px #ffbbb7}
+.lynn-orb::before,.lynn-orb::after{content:"";position:absolute;inset:-13%;border:1px solid #fb81866e;border-radius:50%;transform:rotate(-24deg) scaleY(.58)}
+.lynn-orb::after{inset:-29%;border-color:#fb818642;transform:rotate(22deg) scaleY(.69)}
+.visual-terminal{background:radial-gradient(ellipse at 56% 62%,#154337 0%,#0d2428 48%,#101723 88%);color:#e5fff8}
+.terminal-chart{position:absolute;left:50%;top:51%;width:min(76%,224px);height:auto;transform:translate(-50%,-50%);overflow:visible}
+.terminal-grid{fill:none;stroke:#75b5a436;stroke-width:1}
+.terminal-zone{fill:#70dfbd1f;stroke:#6ce5bd75;stroke-width:1;stroke-dasharray:3 3}
+.terminal-line{fill:none;stroke:#8cf0d5;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.visual-lynn .visual-label,.visual-lynn .visual-bottom,.visual-terminal .visual-label,.visual-terminal .visual-bottom{z-index:1}
+
+/* Screenshot-led demo cards */
+.p555 .p555-intro{margin:-12px 0 26px;color:#d4d7df}
+.p555 .p555-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.p555 .p555-card{padding:0;border-radius:12px;display:flex;flex-direction:column;overflow:hidden;min-width:0}
+.p555 .p555-shot{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;background:#131a27;border-bottom:1px solid #414b59}
+.p555 .p555-card-copy{display:flex;flex-direction:column;padding:16px;flex:1}
+.p555 .p555-index{letter-spacing:.12em;font-size:10px;color:var(--tube,#ff9aaa);margin:0 0 5px}
+.p555 .p555-open{color:var(--tube,#ff9aaa);font-weight:700;font-size:13px;padding-top:14px;margin-top:auto}
+.p555 .p555-open span{display:inline;color:inherit;font-size:inherit}
+.p555 .p555-card:nth-child(6){--tube:#ffc19a}
+@media(max-width:900px){.p555 .p555-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.p555 .p555-grid{grid-template-columns:1fr}}
+.p555 .p555-open span{display:inline-block;width:.56em;height:.56em;margin-inline-start:.25em;border-top:1px solid currentColor;border-right:1px solid currentColor;font-size:inherit;line-height:0;overflow:hidden;text-indent:-10em;vertical-align:.11em}
