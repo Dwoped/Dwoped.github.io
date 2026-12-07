@@ -1,0 +1,27 @@
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#090810;color:#f3edf5;--accent:#ffbda4}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;background:radial-gradient(ellipse at 82% 15%,#1d1225,transparent 57%)}
+main{max-width:1440px;margin:auto;padding:0 clamp(22px,5vw,82px)}
+header{height:84px;border-bottom:1px solid #ffffff20;display:flex;align-items:center;justify-content:space-between}
+.brand,.tag,.age span,.ticks{font:500 .875rem ui-monospace,monospace;letter-spacing:.09em}
+.brand span{color:var(--accent);margin-right:.5em}.tag,.ticks,.age span{color:#c4b6cb}
+.layout{display:grid;grid-template-columns:minmax(245px,.72fr) minmax(0,1.55fr);align-items:center;gap:clamp(28px,5vw,78px);padding:clamp(24px,5vh,58px) 0 24px}
+h1{font:400 clamp(3.8rem,7.4vw,8rem)/.88 Georgia,serif;letter-spacing:-.075em;margin:0 0 26px}
+h1 em{color:var(--accent);font-weight:400}
+p{color:#c4b6cb;line-height:1.55;margin:0;max-width:32ch}
+.status{border-top:1px solid #ffffff20;margin-top:30px;padding-top:19px;min-height:132px}
+h2{font-size:1.25rem;margin:0 0 7px}
+.controls{display:flex;gap:10px}
+button{font:600 .9rem system-ui;padding:10px 18px;border:1px solid #ffffff35;border-radius:7px;color:inherit;background:#ffffff09;cursor:pointer}
+button:first-child{background:var(--accent);color:#23151d;border-color:transparent;min-width:89px}
+button:hover{filter:brightness(1.2)}
+:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.observatory{position:relative;min-height:500px;height:min(69vh,730px);overflow:hidden;border-radius:16px;border:1px solid #ffffff27;background:#100c1b}
+canvas{display:block;width:100%;height:100%}
+.age{position:absolute;top:22px;left:24px;display:grid;gap:8px}.age strong{font:500 1.55rem ui-monospace,monospace}
+.timeline{position:absolute;bottom:0;left:0;width:100%;padding:40px 24px 20px;background:linear-gradient(transparent,#090711eb 55%)}
+input{display:block;width:100%;margin:0 0 12px;accent-color:var(--accent);cursor:pointer}
+.ticks{display:flex;justify-content:space-between;gap:8px;letter-spacing:0}
+footer{color:#b7a9c0;font-size:.875rem;padding-bottom:20px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:730px){header{height:60px}.layout{grid-template-columns:1fr;gap:18px}h1{font-size:clamp(3.4rem,12vw,6rem);margin-bottom:14px}h1 br{display:none}h1 em{margin-left:.12em}.status{margin-top:16px;min-height:105px;padding-top:12px}.observatory{min-height:330px;height:min(54vh,510px)}}

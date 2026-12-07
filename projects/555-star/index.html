@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Watch a massive star live and die in an interactive stellar evolution simulation.">
+<title>555 Star</title>
+<link rel="stylesheet" href="style.css">
+<script src="star.js" defer></script>
+</head>
+<body>
+<main>
+<header><div class="brand"><span aria-hidden="true">✦</span> 555 STAR</div><span class="tag">Stellar evolution</span></header>
+<div class="layout">
+<section class="intro">
+<h1>A star’s<br><em>lifetime.</em></h1>
+<p>Follow a massive star from its first light to the black hole it leaves behind.</p>
+<div class="status" aria-live="polite"><h2 id="phase">Newborn star</h2><p id="detail">Hydrogen fusion begins as the core reaches the temperature needed to ignite.</p></div>
+<div class="controls"><button id="pause" type="button">Pause</button><button id="restart" type="button">Restart</button></div>
+</section>
+<section class="observatory" aria-label="Stellar simulation">
+<canvas id="sky" role="img" aria-label="Visualization of the star"></canvas>
+<div class="age"><span>STELLAR AGE</span><strong id="age">0.00 Myr</strong></div>
+<div class="timeline">
+<label class="sr" for="time">Simulation time</label>
+<input type="range" id="time" min="0" max="36" value="0" step="1">
+<div class="ticks"><span>Birth</span><span>Red supergiant</span><span>Black hole</span></div>
+</div>
+</section>
+</div>
+<footer>Illustrative timeline. Each second advances stellar age. The final collapse is shown in slow motion.</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>555 Orbit · Gravity simulator</title><link rel="stylesheet" href="style.css"><script defer src="orbit.js"></script></head><body><main>
+<header><b><i>◉</i> 555 ORBIT</b><span>Gravity simulator</span></header>
+<section class="board"><div class="field"><canvas aria-label="Orbital launch field. Drag back from the moon and release. Keyboard users can set speed and angle with the sliders."></canvas><div class="hud">FLIGHT PATH <b id="progress">0° / 360°</b></div><div class="key"><i></i> Projected path</div></div>
+<aside><div><h1>Find your<br><em>orbit.</em></h1><p>Launch a moon and complete one revolution around the planet.</p></div>
+<div class="panel"><h2 id="status" aria-live="polite">Ready for launch</h2><p id="hint">Pull back from the moon and release, or tune your launch below.</p></div>
+<label for="speed">Launch speed <output id="speedOut"></output></label><input id="speed" type="range" min=".40" max="1.65" step=".01" value=".70">
+<label for="angle">Launch angle <output id="angleOut"></output></label><input id="angle" type="range" min="-85" max="85" step="1" value="0">
+<div class="buttons"><button id="launch">Launch moon</button><button id="reset">Reset</button></div>
+<small>1.00× is circular speed at the starting distance. At 0°, the launch is tangent to the orbit.</small></aside></section></main></body></html>

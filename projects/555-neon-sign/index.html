@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#11121a"><title>555 Neon Sign · Sign Studio</title><link rel="stylesheet" href="studio.css"></head>
+<body><header><div class="brand"><b class="stamp">555</b> Neon Sign</div><button id="save">↓ &nbsp; Save PNG</button></header>
+<main><section class="work"><div class="caption"><h1>Storefront preview</h1><label class="power"><input id="power" type="checkbox" checked> Power</label></div><div class="frame"><canvas width="1200" height="980" id="scene" aria-label="Your neon lettering mounted in a storefront window above wet pavement"></canvas></div><div class="below"><span id="dimensions">1200 × 980 px</span><label><input id="rain" type="checkbox" checked> Animate rain</label></div></section>
+<aside><h2>Sign workshop</h2><label for="words">Lettering</label><textarea rows="2" id="words" maxlength="42" spellcheck="false">After
+Hours</textarea><label for="style">Tube style</label><select id="style"><option value="script">Marquee italic</option><option value="block">Midnight block</option><option value="mono">Terminal mono</option></select>
+<fieldset><legend>Tube color</legend><div id="colors"></div></fieldset>
+<label for="bend">Bend <output id="bendVal"></output></label><input id="bend" type="range" min="-50" max="50" value="16"><label for="glow">Glow <output id="glowVal"></output></label><input id="glow" type="range" min="0" max="100" value="72">
+<label for="frame">Sign trim</label><select id="frame"><option value="wings">Winged diamond</option><option value="oval">Double oval</option><option value="bare">Bare tubes</option></select><div class="foot"><button id="reset">Reset design</button><span id="status" role="status"></span></div></aside></main><script src="studio.js"></script></body></html>

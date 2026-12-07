@@ -1,0 +1,1 @@
+const root=document.documentElement;const toggle=document.getElementById('theme-toggle');toggle.addEventListener('click',()=>{root.classList.toggle('light');toggle.setAttribute('aria-label',root.classList.contains('light')?'Switch to dark theme':'Switch to light theme');});
